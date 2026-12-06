@@ -1,0 +1,15 @@
+Data/
+Report/
+Reports/
+report/
+reports/
+*.csv
+*.pdf
+*.pptx
+__pycache__/
+.ipynb_checkpoints/
+venv/
+.venv/
+.env
+.virtual_documents/
+anaconda_projects/
